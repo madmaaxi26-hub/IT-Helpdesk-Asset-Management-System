@@ -1,0 +1,22 @@
+# Backend dependencies
+# Install all with:  pip install -r requirements.txt
+
+# FastAPI — the web framework
+fastapi==0.111.0
+
+# Uvicorn — the ASGI server that runs FastAPI
+# [standard] includes extras like websocket support and better performance
+uvicorn[standard]==0.29.0
+
+# SQLAlchemy — the ORM (maps Python classes to DB tables)
+sqlalchemy==2.0.30
+
+# Pydantic — data validation (comes with FastAPI, pinned for compatibility)
+pydantic==2.7.1
+
+# python-dotenv — loads .env files for local development
+python-dotenv==1.0.1
+
+# psycopg2-binary — PostgreSQL driver for Railway deployment
+# "binary" version has no system dependencies — easier to install
+psycopg2-binary==2.9.9
